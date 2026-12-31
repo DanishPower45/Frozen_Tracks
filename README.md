@@ -24,7 +24,7 @@ Frozen Tracks was made by a fan. It is not connected to Nihon Falcom, XSEED, Mar
 ## What you need
 
 - The game you want to play in your Steam library
-- Android 13 or newer on a 64-bit ARM device. **So far it has only been tested on the AYN Thor.**
+- Android 13 or newer on a 64-bit ARM device. **So far it has only been tested on the AYN Thor Pro.**
 - About 25 GB of free space for each game, Wi-Fi and a charger
 - A controller (the handheld's own buttons are fine)
 
